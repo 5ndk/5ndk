@@ -1,18 +1,18 @@
 <div align="center">
-  <img src="https://hugh-portfolio-ten.vercel.app/images/hugh-background.png" alt="Hugh — Web and Discord Bot Developer" width="100%" />
+  <img src="https://5ndk.u36.io/images/hugh-background.png" alt="Hugh — Web and Discord Bot Developer" width="100%" />
 
   <h1>Hey, I'm Hugh 👋</h1>
   <h3>Web &amp; Discord Bot Developer · Cybersecurity Student</h3>
   <p>I build useful Discord bots and modern web experiences for online communities.</p>
 
   <p>
-    <a href="https://hugh-portfolio-ten.vercel.app">
+    <a href="https://5ndk.u36.io/">
       <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00A8D0?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
     </a>
     <a href="https://discord.com/users/297278803149979648">
       <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
     </a>
-    <a href="mailto:hugh@5ndk.io">
+    <a href="mailto:hugh@5ndk.u36.io">
       <img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -35,7 +35,7 @@ My journey started as a Discord user in 2017. I began developing bots in 2019, a
 
 ## Featured Portfolio
 
-- 🌐 **[hugh-portfolio-ten.vercel.app](https://hugh-portfolio-ten.vercel.app)** — my bilingual (English & Arabic) portfolio showcasing my projects, timeline, and technical journey.
+- 🌐 **[5ndk.u36.io](https://5ndk.u36.io/)** — my bilingual (English & Arabic) portfolio showcasing my projects, timeline, and technical journey.
 
 ## What I'm Working On
 
@@ -55,6 +55,6 @@ JavaScript · TypeScript · Node.js · Discord.js · React · Next.js · Express
 
 ## Contact
 
-- **Portfolio:** [hugh-portfolio-ten.vercel.app](https://hugh-portfolio-ten.vercel.app)
+- **Portfolio:** [5ndk.u36.io](https://5ndk.u36.io/)
 - **Discord:** [Message me](https://discord.com/users/297278803149979648)
-- **Email:** [hugh@5ndk.io](mailto:hugh@5ndk.io)
+- **Email:** [hugh@5ndk.u36.io](mailto:hugh@5ndk.u36.io)
